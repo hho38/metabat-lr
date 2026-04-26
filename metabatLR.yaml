@@ -1,0 +1,17 @@
+name: metabatLR
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - joblib=1.1.0
+  - matplotlib=3.5.2
+  - numpy=1.23.1
+  - pandas=1.4.3
+  - scikit-learn=1.1.2
+  - networkx=2.8.5
+  - biopython=1.79
+  - samtools=1.15.1
+  - samblaster=0.1.26
+  - minimap2=2.24
+  - bwa=0.7.17
